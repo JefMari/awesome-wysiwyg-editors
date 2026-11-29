@@ -40,6 +40,7 @@ WYSIWYG Editors that can be use without dependecy to other libraries or framewor
 - [Medium.js](https://github.com/jakiestfu/Medium.js) - A tiny JavaScript library for making contenteditable beautiful (Like Medium's editor). `💤 Inactive`
 - [Milkdown](https://github.com/Milkdown/milkdown) - Plugin driven WYSIWYG markdown editor framework.
 - [Mobiledoc Kit](https://github.com/bustle/mobiledoc-kit) - A toolkit for building WYSIWYG editors with Mobiledoc. `💤 Inactive`
+- [moda-editor](https://github.com/park-taejoon/moda-editor-releases) - Headless rich-text editor with a shared JSON-AST core and official React, Vue 3, Vue 2, Svelte and vanilla adapters.
 - [mutxt.com](https://mutxt.com) - a polished local-first rich-text editor based on `json-joy` Peritext CRDT, available as a web app and desktop app (`npx mu-txt`), plus open-source React `mutxt-react` and Web Component `mutxt-element` libraries.
 - [Pell](https://github.com/jaredreich/pell) - The simplest and smallest (1kB) WYSIWYG text editor for web, with no dependencies. `💤 Inactive`
 - [Pen Editor](https://github.com/sofish/pen) - Enjoy live editing (+markdown). `💤 Inactive`
