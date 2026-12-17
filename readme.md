@@ -176,6 +176,7 @@ WYSIWYG-alike editors
 - [prosemirror](https://github.com/ProseMirror/prosemirror) - The ProseMirror WYSIWYM editor.
 - [rich-textarea](https://github.com/inokawa/rich-textarea) - A textarea component for React to colorize, highlight, decorate texts and offer autocomplete.
 - [Sir Trevor](https://github.com/madebymany/sir-trevor-js) - Rich content editing entirely re-imagined for the web. `💤 Inactive`
+- [Texy Editor](https://github.com/nks-hub/texy-ts-editor) - Editor for the Texy markup language with a toolbar, a client-side parser and live preview, written in TypeScript without dependencies.
 - [woofmark](https://github.com/bevacqua/woofmark) - A modular, progressive, and beautiful Markdown and HTML editor. `💤 Inactive`
 - [ngx-wall](https://github.com/vm-mishchenko/ngx-wall) - Extensible component based editor with fancy drag-and-drop experience. `💤 Inactive`
 - [PDFnoted](https://pdfnoted.com) — Browser-first PDF workspace with AI watermark removal, annotation review, and three-jurisdiction compliance checking (CN/US/EU) `Freemium`
