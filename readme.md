@@ -109,6 +109,7 @@ Editors for your React-based project.
 - [BlockNote](https://github.com/TypeCellOS/BlockNote) - Block-based editor based on ProseMirror and TipTap, meant to be easier to set up and learn.
 - [ckeditor4-react](https://github.com/ckeditor/ckeditor4-react) - An official CKEditor 4 rich text editor component for React. `💤 Inactive`
 - [ckeditor5-react](https://github.com/ckeditor/ckeditor5-react) - An official CKEditor 5 rich text editor component for React.
+- [CleanSheet](https://github.com/vedadtaranin/cleansheet-toolbar) - React editor built on Tiptap with collapsible sections, a floating toolbar and a file manager.
 - [Dante II](https://github.com/michelson/dante2) - A complete rewrite of dante editor in draft-js. `⛔ Deprecated`
 - [Draft.js](https://github.com/facebookarchive/draft-js) - A JavaScript rich text editor framework, built for React and backed by an immutable model. `⛔ Deprecated`
 - [jodit-react](https://github.com/jodit/jodit-react) - React component for Jodit Editor.
