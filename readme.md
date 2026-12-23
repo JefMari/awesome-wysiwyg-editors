@@ -111,6 +111,7 @@ Editors for your React-based project.
 - [ckeditor5-react](https://github.com/ckeditor/ckeditor5-react) - An official CKEditor 5 rich text editor component for React.
 - [Dante II](https://github.com/michelson/dante2) - A complete rewrite of dante editor in draft-js. `⛔ Deprecated`
 - [Draft.js](https://github.com/facebookarchive/draft-js) - A JavaScript rich text editor framework, built for React and backed by an immutable model. `⛔ Deprecated`
+- [heroui-editor](https://github.com/tszones/heroui-editor) - Block editor built with Lexical and HeroUI components, with tables, comments and suggested changes.
 - [jodit-react](https://github.com/jodit/jodit-react) - React component for Jodit Editor.
 - [lexical](https://github.com/facebook/lexical)- An extensible text editor framework, successor to [Draft.js](https://github.com/facebook/draft-js) by Meta.
 - [LexKit](https://github.com/novincode/lexkit)- An Open Source Layer on top of Lexical, to make Lexical more out of the box and DX frienldy.
