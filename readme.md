@@ -48,6 +48,7 @@ WYSIWYG Editors that can be use without dependecy to other libraries or framewor
 - [SCEditor](https://github.com/samclarke/SCEditor) - A lightweight WYSIWYG BBCode and XHTML editor.
 - [Scribe](https://github.com/guardian/scribe) - A rich text editor framework for the web platform, with patches for browser inconsistencies and sensible defaults. `⛔ Deprecated`
 - [Squire](https://github.com/fastmail/Squire) - An HTML5 rich text editor, which provides powerful cross-browser normalisation, whilst being supremely lightweight and flexible.
+- [Stanza](https://github.com/HubbaishRana/stanza-text-editor-components) - Zero-dependency rich text editor with a floating toolbar, Markdown shortcuts and clean HTML output, plus a Markdown editor, mention input and emoji picker, for React, Vue 3 and plain HTML.
 - [Stilo](https://github.com/kojak8791/stilo-editor) - WYSIWYG HTML editor built on ProseMirror, with tables, paste from Word and official React, Vue and Svelte wrappers.
 - [SunEditor](https://github.com/JiHong88/SunEditor) - Pure javascript based WYSIWYG html editor, with no dependencies.
 - [SunnyBooks](https://github.com/iSunnyTT) - Smart Online WYSIWYG html editor for books (and simple static websites).
