@@ -177,6 +177,7 @@ WYSIWYG-alike editors
 - [rich-textarea](https://github.com/inokawa/rich-textarea) - A textarea component for React to colorize, highlight, decorate texts and offer autocomplete.
 - [Sir Trevor](https://github.com/madebymany/sir-trevor-js) - Rich content editing entirely re-imagined for the web. `💤 Inactive`
 - [woofmark](https://github.com/bevacqua/woofmark) - A modular, progressive, and beautiful Markdown and HTML editor. `💤 Inactive`
+- [wordpaste](https://github.com/smrifat1411/wordpaste) - One function that cleans HTML pasted from Word, Excel, Google Docs, ChatGPT and more, for Tiptap, ProseMirror, Lexical, Quill, TinyMCE and CKEditor.
 - [ngx-wall](https://github.com/vm-mishchenko/ngx-wall) - Extensible component based editor with fancy drag-and-drop experience. `💤 Inactive`
 - [PDFnoted](https://pdfnoted.com) — Browser-first PDF workspace with AI watermark removal, annotation review, and three-jurisdiction compliance checking (CN/US/EU) `Freemium`
 
